@@ -116,7 +116,7 @@ export default function CustomersPage() {
         )}
       </div>
 
-      {editing && <PlanEditorDialog customer={editing} api={api} onClose={() => setEditing(null)} />}
+      {editing && <PlanEditorDialog customer={editing} api={api} onClose={() => setEditing(null)} onSaved={() => load()}/>}
     </div>
   )
 }
