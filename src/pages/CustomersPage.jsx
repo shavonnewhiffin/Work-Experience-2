@@ -72,7 +72,7 @@ export default function CustomersPage() {
       {error && <div className="alert alert--error">{error}</div>}
 
       <div className="card">
-        {loading && !rows ? (
+        {loading ? (
           <TableSkeleton rows={10} columns={6} />
         ) : visible.length === 0 ? (
           <EmptyState title="No customers match" body="Try a different status filter." />
